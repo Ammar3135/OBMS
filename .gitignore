@@ -1,0 +1,17 @@
+
+# Private database configuration
+backend/config/database.php
+
+# Environment variables
+.env
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
